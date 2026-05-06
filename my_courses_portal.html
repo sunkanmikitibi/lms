@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Courses - EduLearn Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="flex min-h-screen">
+<!-- Sidebar Navigation -->
+<aside class="w-64 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hidden lg:flex flex-col sticky top-0 h-screen">
+<div class="p-6 flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div>
+<h1 class="font-bold text-lg leading-none">EduLearn Pro</h1>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Student Portal</p>
+</div>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 bg-primary/10 text-primary rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined active-icon">book_5</span>
+<span class="text-sm font-medium">My Courses</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-sm font-medium">Assignments</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-sm font-medium">Messages</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium">Settings</span>
+</a>
+</nav>
+<div class="p-4 mt-auto">
+<div class="bg-primary/5 rounded-xl p-4 border border-primary/10">
+<p class="text-xs font-semibold text-primary uppercase tracking-wider">Premium Access</p>
+<p class="text-sm mt-1 text-slate-600 dark:text-slate-400">Unlock all advanced certifications.</p>
+<button class="w-full mt-3 bg-primary text-white text-sm font-bold py-2 rounded-lg hover:bg-primary/90 transition-colors">Upgrade Pro</button>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col">
+<!-- Header section -->
+<header class="p-6 md:p-10 max-w-7xl mx-auto w-full">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+<div>
+<h2 class="text-3xl md:text-4xl font-black tracking-tight text-slate-900 dark:text-white">My Courses</h2>
+<p class="text-slate-500 dark:text-slate-400 mt-2 text-lg">You have 4 active courses in progress.</p>
+</div>
+</div>
+<!-- Filters & Search -->
+<div class="flex flex-col lg:flex-row gap-4 items-center mb-8">
+<div class="relative w-full lg:max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full pl-10 pr-4 py-3 rounded-xl border-none bg-white dark:bg-slate-800 shadow-sm focus:ring-2 focus:ring-primary outline-none text-slate-700 dark:text-slate-200" placeholder="Search your courses..." type="text"/>
+</div>
+<div class="flex bg-white dark:bg-slate-800 p-1 rounded-xl shadow-sm w-full lg:w-auto">
+<button class="flex-1 lg:px-6 py-2 rounded-lg text-sm font-medium bg-primary text-white shadow-sm">All</button>
+<button class="flex-1 lg:px-6 py-2 rounded-lg text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">In Progress</button>
+<button class="flex-1 lg:px-6 py-2 rounded-lg text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">Completed</button>
+</div>
+<div class="ml-auto hidden xl:block">
+<button class="flex items-center gap-2 px-4 py-3 bg-white dark:bg-slate-800 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 shadow-sm border border-transparent hover:border-slate-200 dark:hover:border-slate-700 transition-all">
+<span class="material-symbols-outlined text-lg">swap_vert</span>
+                            Sort: Recently Accessed
+                        </button>
+</div>
+</div>
+<!-- Course Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Course Card 1 -->
+<div class="group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-800">
+<div class="aspect-video w-full bg-slate-200 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="UI UX design screens on a monitor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmahsmzkPWgm0LWCFvGKIq6DA7GUuilE1h3XI1bhCwGddUBO_r8ocBlKMJAdAaAviISmI2ElPI9XdoBk7am2g9qOha-D6fHe7UmCIsAcb9xjS7hcAqNLWVBV9kE3bIHFGIpd_Xeg_rP1a5VTYO1w-Ddp68PaoD_JMJfG4VwO2iW0IZvCnl7mvv0v2iWS_B5obs7S0uDxxElqyhL3UH5uLQqW5r5C8Sx9uwz6slgCr6c4H2MOVxAJNqW6ei_G3DY9Vzjt8xYMVeTwU"/>
+<div class="absolute top-3 left-3 px-2 py-1 rounded bg-white/90 dark:bg-slate-900/90 text-[10px] font-bold uppercase tracking-wider text-primary">UI/UX Design</div>
+</div>
+<div class="p-5">
+<h3 class="font-bold text-lg text-slate-900 dark:text-white leading-tight mb-1 group-hover:text-primary transition-colors">Advanced UI/UX Design Principles</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Instructor: Jane Doe, Senior Designer</p>
+<div class="space-y-2 mb-6">
+<div class="flex justify-between text-xs font-semibold">
+<span class="text-primary">65% Complete</span>
+<span class="text-slate-400">12/18 Lessons</span>
+</div>
+<div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 65%"></div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary hover:bg-primary/90 text-white font-bold py-2.5 rounded-lg text-sm transition-colors">Continue</button>
+<button class="px-3 py-2.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-800">
+<div class="aspect-video w-full bg-slate-200 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Programming code on a laptop screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_wGcb9yaWtMnsvclM3jnobZHWcinOF1j1dqqT00yJNEgUeR8VnOln3gEWM7w06KjmkOZWrhTerRU9741ocsL4_k6UpICwcLzlt3gw4uJloCbkSsFvwM8b-BlfN4ZbXkvVsnk9TF0VUqUnrMXRb8yAOgnFJj0rqLkH0tXplS2rUNg8xak8wxvEIRSwGNQEFgdAq3FaQizcEMcozCUoIknPUcU-SdrNNNsHzx36tqSg6uuhB_NW-QEAyWovIR5V9_UkcMkZuCwxoTo"/>
+<div class="absolute top-3 left-3 px-2 py-1 rounded bg-white/90 dark:bg-slate-900/90 text-[10px] font-bold uppercase tracking-wider text-primary">Development</div>
+</div>
+<div class="p-5">
+<h3 class="font-bold text-lg text-slate-900 dark:text-white leading-tight mb-1 group-hover:text-primary transition-colors">Full-Stack Web Development</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Instructor: Mark Thompson</p>
+<div class="space-y-2 mb-6">
+<div class="flex justify-between text-xs font-semibold">
+<span class="text-primary">28% Complete</span>
+<span class="text-slate-400">8/32 Lessons</span>
+</div>
+<div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 28%"></div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary hover:bg-primary/90 text-white font-bold py-2.5 rounded-lg text-sm transition-colors">Continue</button>
+<button class="px-3 py-2.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 3 -->
+<div class="group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-800">
+<div class="aspect-video w-full bg-slate-200 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Graphs and data analysis visualization" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIDEyBnXXrq0eFIDfOsDzPDezq97gIXTTqA9bOdNr5ibwXl92o8kgwlZ3hFULScNAD9oS6u_SzjDEs_q3jOdw3oy3q-toMoTKdrVdFaIBfCKHAEowN9IVZ-orqCj5fCW5d_12PDg6fgoTOUisHyIawn9lHhpD7QWk-4g0BGN0Y7AjX3VhBuPoedhUhWMMyc2f6ioaunh2-snLp2onZt8fMe03o51GV1UYnouDyI1GQqU9hwLwRVfu5PMJJJ1owRqgzskf4b4w-yGw"/>
+<div class="absolute top-3 left-3 px-2 py-1 rounded bg-white/90 dark:bg-slate-900/90 text-[10px] font-bold uppercase tracking-wider text-primary">Data Science</div>
+</div>
+<div class="p-5">
+<h3 class="font-bold text-lg text-slate-900 dark:text-white leading-tight mb-1 group-hover:text-primary transition-colors">Python for Data Analysis</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Instructor: Sarah Chen, PhD</p>
+<div class="space-y-2 mb-6">
+<div class="flex justify-between text-xs font-semibold">
+<span class="text-primary">92% Complete</span>
+<span class="text-slate-400">22/24 Lessons</span>
+</div>
+<div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 92%"></div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary hover:bg-primary/90 text-white font-bold py-2.5 rounded-lg text-sm transition-colors">Continue</button>
+<button class="px-3 py-2.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 4 -->
+<div class="group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-800">
+<div class="aspect-video w-full bg-slate-200 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Digital marketing social media icons" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJlQzyworEAHrYBacnD3_QBmB2YQRmt2x0jtSmB_SfNOVgEaKFSDUgqf4vCHw69UdW15QmMKRyjMCcPx_zzhJhvWE1ylYsuYP3XOxF4RRZtixXDcA3dtPJI8Edigv5h0pDEVDaLvZ52-n6gvAqaD3VcFeIPTKUSQ9gSmeMg8hKi6iGHvCLkzD3mc_6mlX3FaFXKahRhwue-55qon4rzWFbcb6Es0dSdQiUxmdsKaklBVvwQGzPkMVWp4Pc9PzUFahy6dR2pLcUpWo"/>
+<div class="absolute top-3 left-3 px-2 py-1 rounded bg-white/90 dark:bg-slate-900/90 text-[10px] font-bold uppercase tracking-wider text-primary">Marketing</div>
+</div>
+<div class="p-5">
+<h3 class="font-bold text-lg text-slate-900 dark:text-white leading-tight mb-1 group-hover:text-primary transition-colors">Digital Marketing Strategy</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Instructor: Alex Rivera</p>
+<div class="space-y-2 mb-6">
+<div class="flex justify-between text-xs font-semibold">
+<span class="text-primary">45% Complete</span>
+<span class="text-slate-400">5/11 Lessons</span>
+</div>
+<div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 45%"></div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary hover:bg-primary/90 text-white font-bold py-2.5 rounded-lg text-sm transition-colors">Continue</button>
+<button class="px-3 py-2.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-lg">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</header>
+<footer class="mt-auto p-8 border-t border-slate-200 dark:border-slate-800 text-center">
+<p class="text-sm text-slate-500 dark:text-slate-400">© 2024 EduLearn Pro. All rights reserved.</p>
+</footer>
+</main>
+</div>
+</body></html>

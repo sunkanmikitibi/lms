@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing - EduLearn Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="text-primary">
+<svg class="size-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<span class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">EduLearn Pro</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Courses</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Instructors</a>
+<a class="text-sm font-medium hover:text-primary transition-colors text-primary border-b-2 border-primary py-5" href="#">Pricing</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Resources</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden sm:block text-sm font-bold px-4 py-2 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-all">Log In</button>
+<button class="bg-primary hover:bg-primary/90 text-white text-sm font-bold px-5 py-2 rounded-lg shadow-sm transition-all">Get Started</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative py-20 px-4 overflow-hidden">
+<div class="absolute inset-0 -z-10 bg-[radial-gradient(45%_45%_at_50%_50%,rgba(25,127,230,0.08)_0%,rgba(255,255,255,0)_100%)]"></div>
+<div class="max-w-4xl mx-auto text-center">
+<h1 class="text-4xl md:text-6xl font-black tracking-tight text-slate-900 dark:text-white mb-6">
+                    Unlock Your Learning Potential
+                </h1>
+<p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 mb-10 max-w-2xl mx-auto">
+                    Choose the right plan for your individual goals or your entire institution. Transparent pricing with no hidden fees.
+                </p>
+<!-- Billing Toggle -->
+<div class="flex items-center justify-center gap-4 mb-12">
+<span class="text-sm font-semibold text-slate-600 dark:text-slate-400">Monthly</span>
+<button class="relative w-14 h-7 bg-primary/20 dark:bg-primary/30 rounded-full p-1 transition-colors focus:outline-none focus:ring-2 focus:ring-primary">
+<div class="translate-x-7 w-5 h-5 bg-primary rounded-full shadow-sm transition-transform"></div>
+</button>
+<span class="text-sm font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+                        Annual 
+                        <span class="bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded-full">Save 20%</span>
+</span>
+</div>
+</div>
+<!-- Pricing Cards -->
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+<!-- Free Plan -->
+<div class="flex flex-col p-8 bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm hover:shadow-md transition-all">
+<div class="mb-8">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Free</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Explore our basics and start learning today.</p>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-black text-slate-900 dark:text-white">$0</span>
+<span class="text-slate-500 font-medium">/month</span>
+</div>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Access to 50+ basic courses
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Community discussion forums
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Mobile app access
+                        </li>
+</ul>
+<button class="w-full py-3 px-4 border-2 border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        Get Started
+                    </button>
+</div>
+<!-- Pro Plan (Recommended) -->
+<div class="relative flex flex-col p-8 bg-white dark:bg-slate-900 border-2 border-primary rounded-2xl shadow-xl transform scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-black uppercase tracking-widest px-4 py-1.5 rounded-full shadow-lg">
+                        Best Value
+                    </div>
+<div class="mb-8">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Pro</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Accelerate your career with professional tools.</p>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-black text-slate-900 dark:text-white">$19</span>
+<span class="text-slate-500 font-medium">/month</span>
+</div>
+<p class="text-xs text-primary font-bold mt-2">Billed annually ($228/year)</p>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-200">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Unlimited access to 2,000+ courses
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-200">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Professional Certifications
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-200">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            AI-driven personalized insights
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-200">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Offline learning mode
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-200">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Direct instructor Q&amp;A
+                        </li>
+</ul>
+<button class="w-full py-4 px-4 bg-primary text-white font-bold rounded-xl shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-[1.02] transition-all">
+                        Try Pro Free
+                    </button>
+</div>
+<!-- Enterprise Plan -->
+<div class="flex flex-col p-8 bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm hover:shadow-md transition-all">
+<div class="mb-8">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Enterprise</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Scalable solutions for teams and institutions.</p>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-black text-slate-900 dark:text-white">Custom</span>
+</div>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Custom learning paths
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            SSO and Advanced Security
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            Dedicated Account Manager
+                        </li>
+<li class="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+                            LMS Integration support
+                        </li>
+</ul>
+<button class="w-full py-3 px-4 border-2 border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white font-bold rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        Contact Sales
+                    </button>
+</div>
+</div>
+</section>
+<!-- Detailed Comparison Table -->
+<section class="py-24 px-4 bg-white dark:bg-background-dark/50">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Compare Plans</h2>
+<p class="text-slate-600 dark:text-slate-400">Everything you need to know about our learning experience</p>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<th class="py-6 px-4 text-left font-bold text-slate-900 dark:text-white bg-white dark:bg-background-dark/80 sticky left-0 z-20">Features</th>
+<th class="py-6 px-4 text-center font-bold text-slate-900 dark:text-white">Free</th>
+<th class="py-6 px-4 text-center font-bold text-primary">Pro</th>
+<th class="py-6 px-4 text-center font-bold text-slate-900 dark:text-white">Enterprise</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800/50">
+<!-- Category: Content -->
+<tr class="bg-slate-50/50 dark:bg-slate-800/20">
+<td class="py-3 px-4 text-xs font-black uppercase tracking-widest text-slate-400" colspan="4">Content &amp; Access</td>
+</tr>
+<tr>
+<td class="py-5 px-4 text-sm font-medium text-slate-700 dark:text-slate-300 sticky left-0 bg-white dark:bg-background-dark/80">Course Library Size</td>
+<td class="py-5 px-4 text-center text-sm">50+ Courses</td>
+<td class="py-5 px-4 text-center text-sm font-bold text-primary">2,000+ Courses</td>
+<td class="py-5 px-4 text-center text-sm">Custom Catalog</td>
+</tr>
+<tr>
+<td class="py-5 px-4 text-sm font-medium text-slate-700 dark:text-slate-300 sticky left-0 bg-white dark:bg-background-dark/80">Premium Masterclasses</td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-slate-300 dark:text-slate-700">remove</span></td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-primary">check_circle</span></td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-primary">check_circle</span></td>
+</tr>
+<tr>
+<td class="py-5 px-4 text-sm font-medium text-slate-700 dark:text-slate-300 sticky left-0 bg-white dark:bg-background-dark/80">Offline Learning</td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-slate-300 dark:text-slate-700">remove</span></td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-primary">check_circle</span></td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-primary">check_circle</span></td>
+</tr>
+<!-- Category: Experience -->
+<tr class="bg-slate-50/50 dark:bg-slate-800/20">
+<td class="py-3 px-4 text-xs font-black uppercase tracking-widest text-slate-400" colspan="4">Learning Experience</td>
+</tr>
+<tr>
+<td class="py-5 px-4 text-sm font-medium text-slate-700 dark:text-slate-300 sticky left-0 bg-white dark:bg-background-dark/80">AI Learning Assistant</td>
+<td class="py-5 px-4 text-center text-sm">Limited</td>
+<td class="py-5 px-4 text-center text-sm">Unlimited</td>
+<td class="py-5 px-4 text-center text-sm">Custom AI Models</td>
+</tr>
+<tr>
+<td class="py-5 px-4 text-sm font-medium text-slate-700 dark:text-slate-300 sticky left-0 bg-white dark:bg-background-dark/80">Quizzes &amp; Assignments</td>
+<td class="py-5 px-4 text-center text-sm">Auto-graded only</td>
+<td class="py-5 px-4 text-center text-sm">Advanced Labs</td>
+<td class="py-5 px-4 text-center text-sm">Custom Assessments</td>
+</tr>
+<tr>
+<td class="py-5 px-4 text-sm font-medium text-slate-700 dark:text-slate-300 sticky left-0 bg-white dark:bg-background-dark/80">Course Certifications</td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-slate-300 dark:text-slate-700">remove</span></td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-primary">check_circle</span></td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-primary">check_circle</span></td>
+</tr>
+<!-- Category: Administration -->
+<tr class="bg-slate-50/50 dark:bg-slate-800/20">
+<td class="py-3 px-4 text-xs font-black uppercase tracking-widest text-slate-400" colspan="4">Administration</td>
+</tr>
+<tr>
+<td class="py-5 px-4 text-sm font-medium text-slate-700 dark:text-slate-300 sticky left-0 bg-white dark:bg-background-dark/80">Admin Dashboard</td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-slate-300 dark:text-slate-700">remove</span></td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-slate-300 dark:text-slate-700">remove</span></td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-primary">check_circle</span></td>
+</tr>
+<tr>
+<td class="py-5 px-4 text-sm font-medium text-slate-700 dark:text-slate-300 sticky left-0 bg-white dark:bg-background-dark/80">Bulk License Discount</td>
+<td class="py-5 px-4 text-center text-sm"><span class="material-symbols-outlined text-slate-300 dark:text-slate-700">remove</span></td>
+<td class="py-5 px-4 text-center text-sm">Save up to 10%</td>
+<td class="py-5 px-4 text-center text-sm font-bold">Custom Quotes</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-24 px-4 bg-background-light dark:bg-background-dark">
+<div class="max-w-3xl mx-auto">
+<h2 class="text-3xl font-bold text-center mb-12 text-slate-900 dark:text-white">Frequently Asked Questions</h2>
+<div class="space-y-6">
+<div class="p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800">
+<h3 class="text-base font-bold mb-3 text-slate-900 dark:text-white">Can I cancel my subscription anytime?</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Yes, you can cancel your subscription at any time from your account settings. You will continue to have access to your plan until the end of your current billing period.</p>
+</div>
+<div class="p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800">
+<h3 class="text-base font-bold mb-3 text-slate-900 dark:text-white">Do you offer discounts for non-profits?</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Absolutely! We provide special pricing for registered non-profit organizations and educational institutions. Please contact our sales team for more details.</p>
+</div>
+<div class="p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800">
+<h3 class="text-base font-bold mb-3 text-slate-900 dark:text-white">What payment methods do you accept?</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">We accept all major credit cards, PayPal, and for Enterprise plans, we also support bank transfers and invoicing.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-20 px-4">
+<div class="max-w-5xl mx-auto rounded-3xl overflow-hidden relative">
+<div class="absolute inset-0 bg-primary opacity-90"></div>
+<div class="absolute inset-0 mix-blend-overlay opacity-30" data-alt="Abstract geometric educational patterns background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDzB_pBJeM1NQ-m10cFQfO5rM24hJFCAvyvioKsKZR8-vyP02SHDvk53Il7GDq9s791BJE0jUUCw0vyP3RzW_HSXRLT2QyIWd_hfQyRQ5FaBw9TaktBuz7ip8dyrEozu2SSF9OWSEgB2PfmMWAsSNfJ9plf37BSf0BxK5eiKzygTUG6RsfnFvIR_hQ3-yEswF_LEVfeDdwZXvlxjOcyU2P42lH5FXFSdDppzdrRikSx-1WnRelqNImx61VrwFSeVe3iFh3rTZwY1DA');"></div>
+<div class="relative z-10 p-12 md:p-20 text-center text-white">
+<h2 class="text-3xl md:text-5xl font-black mb-6">Ready to start learning?</h2>
+<p class="text-lg mb-10 text-white/90 max-w-xl mx-auto">Join over 5 million learners worldwide and start building your future today.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-white text-primary font-bold px-8 py-4 rounded-xl hover:bg-slate-50 transition-colors">Start Your 7-Day Free Trial</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white font-bold px-8 py-4 rounded-xl hover:bg-white/20 transition-colors">Compare Features</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="py-12 px-4 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<div class="text-primary opacity-50">
+<svg class="size-6" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor"></path>
+</svg>
+</div>
+<span class="text-lg font-bold text-slate-400">EduLearn Pro</span>
+</div>
+<div class="flex gap-8">
+<a class="text-sm text-slate-500 hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-sm text-slate-500 hover:text-primary" href="#">Terms of Service</a>
+<a class="text-sm text-slate-500 hover:text-primary" href="#">Contact Us</a>
+</div>
+<p class="text-sm text-slate-400">© 2024 EduLearn Pro Inc. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
